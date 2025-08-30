@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fatma’ya Mesaj</title>
+<style>
+body {
+  margin:0;
+  padding:0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: pink;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  overflow:hidden;
+}
+#container {
+  text-align:center;
+  background: rgba(255,255,255,0.3);
+  padding: 30px;
+  border-radius: 20px;
+}
+button {
+  font-size:30px;
+  margin: 10px;
+  padding: 10px 20px;
+  border:none;
+  border-radius:15px;
+  cursor:pointer;
+  transition: transform 0.2s;
+}
+button:hover {
+  transform: scale(1.2);
+}
+#message {
+  font-size:24px;
+  margin-bottom:20px;
+}
+.emoji {
+  font-size: 40px;
+}
+</style>
+</head>
+<body>
+<div id="container">
+  <div id="message">
+    Fatma’m güzelim bir tanem yavrum özür dilerim seni çok seviyorum hadi barışalım 🥺
+  </div>
+  <button id="yes">🫀 EVET</button>
+  <button id="no">🖕 HAYIR</button>
+</div>
+
+<script>
+let noBtn = document.getElementById('no');
+let yesBtn = document.getElementById('yes');
+let clickCount = 0;
+
+noBtn.addEventListener('click', () => {
+  clickCount++;
+  yesBtn.style.fontSize = 30 + clickCount*3 + "px";
+  if(clickCount >= 10){
+    noBtn.style.display="none";
+  }
+});
+
+yesBtn.addEventListener('click', () => {
+  window.location.href="https://www.youtube.com/watch?v=Ri6wSbrJjZ8"; // Örnek şarkı linki
+});
+</script>
+</body>
+</html>
